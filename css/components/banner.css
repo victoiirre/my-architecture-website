@@ -1,0 +1,22 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('../../images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 200px 0;
+  color: white;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 65px;
+  font-family: 'Roboto', sans-serif;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 24px;
+  font-weight: 300;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
